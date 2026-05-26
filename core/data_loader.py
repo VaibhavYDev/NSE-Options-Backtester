@@ -5,16 +5,16 @@ from typing import Tuple, Optional
 
 # columns we absolutely need — mapped to all the names NSE/brokers tend to use
 REQUIRED = {
-    "date":        ["date", "Date", "DATE", "timestamp", "Timestamp"],
+    "date":        ["date", "Date", "DATE", "timestamp", "Timestamp", "TIMESTAMP"],
     "symbol":      ["symbol", "Symbol", "SYMBOL", "ticker", "Ticker"],
-    "strike":      ["strike", "Strike", "STRIKE", "strike_price", "StrikePrice"],
-    "option_type": ["option_type", "OptionType", "type", "Type", "CE_PE", "call_put"],
+    "strike":      ["strike", "Strike", "STRIKE", "strike_price", "StrikePrice", "STRIKE_PR"],
+    "option_type": ["option_type", "OptionType", "type", "Type", "CE_PE", "call_put", "OPTION_TYP"],
     "open":        ["open", "Open", "OPEN"],
     "high":        ["high", "High", "HIGH"],
     "low":         ["low", "Low", "LOW"],
     "close":       ["close", "Close", "CLOSE", "ltp", "LTP"],
-    "volume":      ["volume", "Volume", "VOLUME", "vol"],
-    "oi":          ["oi", "OI", "open_interest", "OpenInterest", "open interest"],
+    "volume":      ["volume", "Volume", "VOLUME", "vol", "CONTRACTS"],
+    "oi":          ["oi", "OI", "open_interest", "OpenInterest", "open interest", "OPEN_INT"],
     "underlying":  ["underlying", "Underlying", "spot", "Spot", "spot_price", "index_price"],
 }
 
