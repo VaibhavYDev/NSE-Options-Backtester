@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data files — don't commit actual NSE data (can be large + proprietary)
+sample_data/*.csv
+sample_data/*.xlsx
+sample_data/*.xls
+!sample_data/SCHEMA_TEMPLATE.csv
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs and temp
+*.log
+tmp/
+temp/
